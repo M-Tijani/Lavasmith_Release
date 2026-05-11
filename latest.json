@@ -1,0 +1,11 @@
+{
+  "version": "0.3.0",
+  "notes": "Initial release with auto-updater.",
+  "pub_date": "2026-05-11T12:00:00Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTW9nR0JIcHIvcS9Pc0FXOHA3OHlYaFdrK3EzTkJWNzdaVnplWXJ1ODJRbzI4K0FEa09DVERyL0dkaFR4d1F5UCt3VWN3YmxYRnE2TlV2cGpmZlRFQzEzN0pud0xFQndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzc4NDQ5MjMzCWZpbGU6bGF2YXNtaXRoXzAuMy4wX3g2NF9lbi1VUy5tc2kKSFVDUFJCbUhsY3VqV3RWRlVaSlhXa2dvYWVkVHlLWmxtbEdyMVZOUk5VSU5aRkVzU2llbjJqZXhkdjBMYmlyd3BuVExEZzR6ZkIrWjltVTl4OWU3Q0E9PQo=",
+      "url": "https://github.com/M-Tijani/Lavasmith_Release/releases/download/0.3.0/lavasmith_0.3.0_x64_en-US.msi"
+    }
+  }
+}
