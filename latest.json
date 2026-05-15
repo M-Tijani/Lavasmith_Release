@@ -1,11 +1,11 @@
 {
-  "version": "0.4.0",
-  "notes": "Added support for Tab Groups / Tab Reordering and improved performance.",
-  "pub_date": "2026-05-12T05:43:00Z",
+  "version": "0.5.0",
+  "notes": "Something Fixed related to security improved performance.",
+  "pub_date": "2026-05-15T06:34:00Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTW9nR0JIcHIvcStudno3M3dYNU5ncFpJMVVBdkEraGV0THhPMXBML25ta2xpbjVSeGkyWi94Tkc3SXRaOFpmalU5L2pNcTl2dGt6MHpDb0xnbzRwVWFTL1FzM2JzdFF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzc4NjA1NDkxCWZpbGU6bGF2YXNtaXRoXzAuNC4wX3g2NF9lbi1VUy5tc2kKOWY0YVg2ZkRZZGovZmdSTitkR2tTWGFIU3JBT1NaOUt0N2ZQd0x4c3krRmxiSFQxVlc2ek5sczEvOUoxaXZTZU83UVdtQ2Y0YnR6TXorVmRBd3prQVE9PQo=",
-      "url": "https://github.com/M-Tijani/Lavasmith_Release/releases/download/0.4.0/lavasmith_0.4.0_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTW9nR0JIcHIvcS80ZTgxekxvMVl6Y1JIQVAyWUpKbFh6NzdvNEV0ZUFxRFJpTlJBa1hORWpzLzI5R21oQnJCd093aUxUVDVPTmc0blY1T1hWZVdZR3RhM3A0OUgybWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzc4ODY2MTQ0CWZpbGU6bGF2YXNtaXRoXzAuNS4wX3g2NF9lbi1VUy5tc2kKcmRuaGtFYmhEN0EzYW43WlJDY25SSGQ3RFJpelU5OXIrZ3V5aE5aTU8veVkzWFZoVGZoYSs5a2RtUEhhK3dJTFpRUzd0K1ZBNTFrQS85M3Z0b2hEQWc9PQo=",
+      "url": "https://github.com/M-Tijani/Lavasmith_Release/releases/download/0.5.0/lavasmith_0.5.0_x64_en-US.msi"
     }
   }
 }
