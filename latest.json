@@ -1,11 +1,11 @@
 {
-  "version": "0.5.0",
-  "notes": "Something Fixed related to security improved performance.",
-  "pub_date": "2026-05-15T06:34:00Z",
+  "version": "0.5.1",
+  "notes": "- Fixes a critical bug that caused the application to crash on startup for some users. If you were affected by this issue, please update to this version immediately.\n- Improved performance when loading large projects, resulting in faster startup times and smoother operation.\n- Added support for new file formats, allowing you to import and export a wider range of assets.\n- Updated the user interface with a fresh new look and improved navigation for a better user experience.\n- Fixed various minor bugs and made several under-the-hood improvements to enhance stability and reliability.",
+  "pub_date": "2026-05-15T07:35:00Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTW9nR0JIcHIvcXhkTENob24zMkREL2YzNUlaN3dIZStGNnVsekgyNllpaUxGYUFGT0tGcms3WnhUUmdJYWovVDlscGtId3lhNkRlR1U1WGJmYllyRG0xTDJJZGwxb2dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzc4ODY3NDgwCWZpbGU6bGF2YXNtaXRoXzAuNS4wX3g2NF9lbi1VUy5tc2kKdXlrZjlYWVprVk9TVFlTeStuczBFVjNhV05YWjJNd3phZThBaEVONjZLMHBwMHBHQTJleTNzWndRNFdHV0FGSXJyN2dxd01BUVROcHd1aHFyakdVQ3c9PQo=",
-      "url": "https://github.com/M-Tijani/Lavasmith_Release/releases/download/0.5.0/lavasmith_0.5.0_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTW9nR0JIcHIvcTNSNU03KzhxcWN4NzI0ZW1XeWt5SEZaOEt1c3RjOTVoUTZjSDBmNnRnS3E3SUZTMS9iWnhQRWhIdmNCWkdxcFdNSGMxSENrT1FOa0g5VEVOU01adXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzc4ODY5OTY4CWZpbGU6bGF2YXNtaXRoXzAuNS4xX3g2NF9lbi1VUy5tc2kKaVc0MXlqR00waE9ua0Y5NndnTnowNEUyR1hVMEN0U2JpWjlOUU45OU11R00vdDFzRlJvK01PMGJmcmJyVytmMGFkRHMwLzBrT2ZlRlJKVFFtYVVtRFE9PQo=",
+      "url": "https://github.com/M-Tijani/Lavasmith_Release/releases/download/0.5.1/lavasmith_0.5.1_x64_en-US.msi"
     }
   }
 }
