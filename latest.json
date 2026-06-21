@@ -1,11 +1,11 @@
 {
-  "version": "0.5.2",
+  "version": "0.5.3",
   "notes": "- Fixes a bug where user configurations were not being saved correctly.",
   "pub_date": "2026-06-14T12:10:00Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTW9nR0JIcHIvcTBET3AxYVR4dndxZE5Za2J5U2Z0SEJwM1pXelp2Q0lTcnhrV01KREo2aVluZ3R5SUN0TzFYRWtaTWIwSFpTNWdCazczdkZSV0tYVXhxNG5lTGkzSGc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzgxNDM2MDE4CWZpbGU6bGF2YXNtaXRoXzAuNS4yX3g2NF9lbi1VUy5tc2kKdkR6ZndHcC94VkNpR2JpZ1NwMVFpMUtGeTdVWS9Ba0lENjl4dng5dzZOejFUM0l2bUc4RWlvalhmTVdZRjFBdUVBTnQrVktwT05yMmNsNUVaMko2Q3c9PQo=",
-      "url": "https://github.com/M-Tijani/Lavasmith_Release/releases/download/0.5.2/lavasmith_0.5.2_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTW9nR0JIcHIvcTFrRmhRM291Q1ZvbEpvL0I3Q244NGdpa1djL0djWEs0Zy9sdjQ0ZS9lSkdOTE9GVTlzZFBKYU40dlV3Mm9XTy8rMG8va3dDRUd2TU9hTW9OS2Jud2c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzgyMDQ1NjI0CWZpbGU6bGF2YXNtaXRoXzAuNS4zX3g2NF9lbi1VUy5tc2kKN1JoZk5ZMnlyYjZxeUh1aE94TXVYNUplVjFYemNIalpZNjB0cHdkT1NZckhPQzI2MmhrOHRDUWJyeFlkQkt2TFBvRFNWcmsxcDR2dUxEYldBSXNpRGc9PQo=",
+      "url": "https://github.com/M-Tijani/Lavasmith_Release/releases/download/0.5.3/lavasmith_0.5.3_x64_en-US.msi"
     }
   }
 }
