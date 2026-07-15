@@ -1,11 +1,11 @@
 {
-  "version": "0.5.3",
-  "notes": "- Fixes a bug where user configurations were not being saved correctly.",
+  "version": "0.5.4",
+  "notes": "- fixed windows detection for some classes not working.",
   "pub_date": "2026-06-14T12:10:00Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTW9nR0JIcHIvcTFrRmhRM291Q1ZvbEpvL0I3Q244NGdpa1djL0djWEs0Zy9sdjQ0ZS9lSkdOTE9GVTlzZFBKYU40dlV3Mm9XTy8rMG8va3dDRUd2TU9hTW9OS2Jud2c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzgyMDQ1NjI0CWZpbGU6bGF2YXNtaXRoXzAuNS4zX3g2NF9lbi1VUy5tc2kKN1JoZk5ZMnlyYjZxeUh1aE94TXVYNUplVjFYemNIalpZNjB0cHdkT1NZckhPQzI2MmhrOHRDUWJyeFlkQkt2TFBvRFNWcmsxcDR2dUxEYldBSXNpRGc9PQo=",
-      "url": "https://github.com/M-Tijani/Lavasmith_Release/releases/download/0.5.3/lavasmith_0.5.3_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTW9nR0JIcHIvcXlBdlVyRStoY2hoQ3V4VkRNV3A0Q3JqTG12R0dRQmZ3aWlWaTJiQWlUSE9HSHBQbHVjRDg5cUFBbmVkRDMvWTBITVBYNWl3Vzh2NUN0Nk9zVmgrd2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg0MDkyMTIwCWZpbGU6bGF2YXNtaXRoXzAuNS40X3g2NF9lbi1VUy5tc2kKakRLVHU5dU01QXV3aWVQWmt5RjBpWEZlWklUQXRXeDRLRUFqYStRak5NcS9Sa0pEVVpORGhvNjd4R3ZuR002aFluZXlGNURhLzRjNUF6S2xvSTRUREE9PQo=",
+      "url": "https://github.com/M-Tijani/Lavasmith_Release/releases/download/0.5.4/lavasmith_0.5.4_x64_en-US.msi"
     }
   }
 }
