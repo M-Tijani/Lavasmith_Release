@@ -1,11 +1,11 @@
 {
-  "version": "0.5.4",
-  "notes": "- fixed windows detection for some classes not working.",
+  "version": "0.5.5",
+  "notes": "--New UI/UX Build",
   "pub_date": "2026-06-14T12:10:00Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTW9nR0JIcHIvcXlBdlVyRStoY2hoQ3V4VkRNV3A0Q3JqTG12R0dRQmZ3aWlWaTJiQWlUSE9HSHBQbHVjRDg5cUFBbmVkRDMvWTBITVBYNWl3Vzh2NUN0Nk9zVmgrd2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg0MDkyMTIwCWZpbGU6bGF2YXNtaXRoXzAuNS40X3g2NF9lbi1VUy5tc2kKakRLVHU5dU01QXV3aWVQWmt5RjBpWEZlWklUQXRXeDRLRUFqYStRak5NcS9Sa0pEVVpORGhvNjd4R3ZuR002aFluZXlGNURhLzRjNUF6S2xvSTRUREE9PQo=",
-      "url": "https://github.com/M-Tijani/Lavasmith_Release/releases/download/0.5.4/lavasmith_0.5.4_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTW9nR0JIcHIvcTQ1aVJtQ1NEcDJMazBhT01NR0pqNDEycGNIdGV6MXFiQWk5TWcrZkJ1WXRUakpxSUNhMFFyRHJ3ZjhMSXJYQjJCd3lGbEtka09paEljdVlrOFd1elFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg0OTMxMzgzCWZpbGU6bGF2YXNtaXRoXzAuNS41X3g2NF9lbi1VUy5tc2kKN0x6Sk8vSitYQ1RNclYrVnZCQTNERXFoWXdIMG14ZXJIcldOUUV5R0tpU1lHeTMyUEo5VWE0V0tGaU5CMzUwNUkrUTFiZDZxQ3hUY2dPRXBnS01kREE9PQo=",
+      "url": "https://github.com/M-Tijani/Lavasmith_Release/releases/download/0.5.5/lavasmith_0.5.5_x64_en-US.msi"
     }
   }
 }
