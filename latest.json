@@ -4,8 +4,8 @@
   "pub_date": "2026-06-14T12:10:00Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTW9nR0JIcHIvcTQ1aVJtQ1NEcDJMazBhT01NR0pqNDEycGNIdGV6MXFiQWk5TWcrZkJ1WXRUakpxSUNhMFFyRHJ3ZjhMSXJYQjJCd3lGbEtka09paEljdVlrOFd1elFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg0OTMxMzgzCWZpbGU6bGF2YXNtaXRoXzAuNS41X3g2NF9lbi1VUy5tc2kKN0x6Sk8vSitYQ1RNclYrVnZCQTNERXFoWXdIMG14ZXJIcldOUUV5R0tpU1lHeTMyUEo5VWE0V0tGaU5CMzUwNUkrUTFiZDZxQ3hUY2dPRXBnS01kREE9PQo=",
-      "url": "https://github.com/M-Tijani/Lavasmith_Release/releases/download/0.5.5/lavasmith_0.5.5_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTW9nR0JIcHIvcTZmUGdHcVhWWkJ4azlFZko4ckk2d0ZjWnYvd25nZ0cvQmdVMG1KM1ROaklwaVlhdkZZNFZMYU9qUEJEQmt6UHlta3NBWklMK1ZLUUludFJwN2RIRndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0MTYzMzM0CWZpbGU6bGF2YXNtaXRoXzAuNS42X3g2NF9lbi1VUy5tc2kKYSs1ZzlmSEdYS0ZjNlUxRGE1OXlMY0ZYeVdtWmcvT2V6WVJ2Z1YyUkkzcjdsbTN5YjhnK0pGWVFDTzVXRW44UWplL3ZRd3ZING1lVmVMTVBKQWVDQXc9PQo=",
+      "url": "https://github.com/M-Tijani/Lavasmith_Release/releases/download/0.5.6/lavasmith_0.5.6_x64_en-US.msi"
     }
   }
 }
